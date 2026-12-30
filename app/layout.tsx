@@ -14,8 +14,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           {children}
           <Identify />
           <Script
-            src="https://app.trackrev.io/p.js"
-            data-id="d277b849-aaeb-4256-8f15-44817a9b30cf"
+            src="https://track.getlunova.uk/p.js"
+            data-id="7adb5cff-10e0-49c1-b8c0-9b6ad9a87643"
             strategy="afterInteractive"
           />
         </body>
